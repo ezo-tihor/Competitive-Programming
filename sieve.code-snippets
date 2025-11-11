@@ -1,0 +1,40 @@
+{
+	"sieve prime and factors": {
+		"prefix": "sieve",
+		"body": [
+		  "vector<long long> primes;",
+		  "ll nax = 2e5 + 5;",
+		  "vector<bool> is_prime(nax+1, true);",
+		  "void sieve(){",
+		  "    is_prime[0] = is_prime[1] = false;",
+		  "    for (ll i = 2; i <= nax; i++) {",
+		  "        if (is_prime[i] && i * i <= nax) {",
+		  "            for (ll j = i * i; j <= nax; j += i)",
+		  "                is_prime[j] = false;",
+		  "        }",
+		  "    }",
+		  "    for(ll i=2;i<=nax;i++){",
+		  "        if(is_prime[i]){",
+		  "            primes.push_back(i);",
+		  "        }",
+		  "    }",
+		  "}",
+		  "vector<long long> factorization(long long n) {",
+		  "    vector<long long> factors;",
+		  "    for (long long d : primes) {",
+		  "        if (d * d > n)",
+		  "            break;",
+		  "        while (n % d == 0) {",
+		  "            factors.push_back(d);",
+		  "            n /= d;",
+		  "        }",
+		  "    }",
+		  "    if (n > 1)",
+		  "        factors.push_back(n);",
+		  "    return factors;",
+		  "}",
+		  ""
+		],
+		"description": "sieve prime and factors"
+	  }
+}

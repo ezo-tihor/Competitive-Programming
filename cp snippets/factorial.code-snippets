@@ -1,0 +1,33 @@
+{
+	"ncr and factorial": {
+		"prefix": "factorial",
+		"body": [
+		  "ll fac[100005],inv[100005];",
+		  "void factorials(int n=100005)",
+		  "{",
+		  "    fac[0] = 1;",
+		  "    ll k=0;",
+		  "    for(k=1; k<n; k++)",
+		  "    {",
+		  "        fac[k] = (fac[k - 1] * k) % MOD;",
+		  "    }",
+		  "    k--;",
+		  "    inv[k]=fast_pow(fac[k],MOD-2);",
+		  "    for(k--; k>=0; k--)",
+		  "    {",
+		  "        inv[k]=((inv[k+1]%MOD)*(k+1))%MOD;",
+		  "    }",
+		  "}",
+		  "",
+		  "ll ncr(ll n, ll r)",
+		  "{",
+		  "    if(r>n || n<0 || r<0)",
+		  "    {",
+		  "            return 0;",
+		  "    }",
+		  "    return ((fac[n]*inv[r]%MOD) * (inv[n-r]%MOD))%MOD;",
+		  "}"
+		],
+		"description": "ncr and factorial"
+	  }
+}

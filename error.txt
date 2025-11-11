@@ -1,0 +1,1 @@
+Assertion failed: (false), function readInt, file codechef.cpp, line 54.

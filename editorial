@@ -1,0 +1,3 @@
+The problem can be solved using dynamic programming. 
+
+Let dp[i][j] define the number of sequences of length i that ends with j.

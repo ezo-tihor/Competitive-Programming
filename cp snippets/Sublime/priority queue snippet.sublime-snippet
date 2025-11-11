@@ -1,0 +1,16 @@
+<snippet>
+  <content><![CDATA[
+struct myComp {
+    constexpr bool operator()( pp const& a, pp const& b)
+        const noexcept
+    {
+        return a.se < b.se;
+    }
+};
+priority_queue<pp,vector<pp>,myComp> pq;
+]]></content>
+  <tabTrigger>pq_custom</tabTrigger>
+  <description>priority queue snippet</description>
+  <!-- Optional: Set a scope to limit where the snippet will trigger -->
+  <scope >source.c++</scope >
+</snippet>

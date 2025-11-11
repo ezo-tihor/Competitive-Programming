@@ -1,0 +1,123 @@
+
+
+Batch OS :
+
+
+Multiprogramming : 
+
+Take multiple processes in RAM (as much as possible). Non preemptive. Process 1 is completed by CPU then only process 2 is taken. Cpu doesn't stay idle.
+
+Multitasking : 
+
+Response time is better. Allocates some time for each process and moves forward after that. Preemptive. (Round robin scheduling)
+
+Real time OS :
+
+Hard real time os - time matters a lot. Delay not possible. Eg missiles,  flight simulation.
+
+Soft real time os - Some delay is fine. No critical situation will arise.
+
+Distributed OS :
+
+All machines are geographically separated.
+
+Clustered OS :
+
+All machines are together in a cluster and they are connected through a LAN. Computation power increases. Scalability is more.
+
+Embedded OS :
+
+Embedded systems having them. Chips etc.
+ 
+
+Process States :
+
+New - a new process is created for the first time and stored in the secondary memory (hard disk).
+
+Ready - using long term scheduling (multiprogramming), max number of processes possible are put into the ready state/queue which is in the RAM.
+
+Running - Processes are dispatched/scheduled to enter the running state (assume uni-processor system). Process is in execution in the running state (process still in the RAM, status is changed to running.
+
+Terminated - As the process is completed, deallocation of the resources takes place. It is freed from the the RAM.
+
+Short term scheduler is also used between ready and running. Process in the running state can be suspended and be sent back to the ready state. Reasons - priority/time quantum.
+
+Non-preemptive : ongoing process is not paused or suspended. Completed in one go.
+
+Preemptive - suspended in between for any reason (round robin).
+
+Waiting state : a process in running state can be sent to the waiting state if it has some I/O request which will take time (reading from secondary memory). After it is completed it is again sent back to the ready state in the queue.
+
+Suspend state : Waiting state queue will get full if multiple processes have I/O request and they are sent to the waiting state queue. Processes are the swapped out from the RAM and stored in secondary memory instead.
+
+Chmod command (change mode) : give permission on some file or directory.
+
+_ _ _ _ _ _ _ _ _ -> 3 blocks each for UGO (user group others). RWX for each (read, write, execution). If number are given, convert them to binary and check bits. (Eg 5 = 101 -> R_X).
+
+System calls : lseek, read, write, fork.
+
+Lseek : used to move the read-write header. lseek(f_name, 10, SEEK_CUR) moves pointer 10 places to the right of the current position. lseek(f_name, 5, SEEK_SET) sets the read-write pointer to the 5th position. lseek(f_name, -5, SEEK_END) moves header 5 positions from the end.
+
+
+File related : open(), read(), write(), close(), create file
+
+Device related : read, write, reposition, ioctl (I/O control), fcntl (file control).
+
+Information : getPid (get process id), attributes, get system time and data.
+
+Process control : load, execute, abort, Fork, wait (for synchronisation), signal (for semaphores), allocate.
+
+Communication (inter processes) : pipe(), create/delete connections, shmgot() (shared memory).
+
+Fork() : Creates a child process which is a copy of parent process. Return 0 if it is a child process else returns positive number if it is parent process.
+
+Eg :
+
+main()
+
+if(fork() && fork())
+	print hello
+
+Print hello  
+
+
+Process vs threads : 
+
+
+User level thread vs kernel level thread :
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

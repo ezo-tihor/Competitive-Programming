@@ -1,0 +1,19 @@
+Topic wise questions (All data structures and algos)
+
+https://codeforces.com/blog/entry/55274
+
+https://blog.shahjalalshohag.com/topic-list/
+
+https://codeforces.com/blog/entry/67679
+
+https://codeforces.com/blog/entry/337
+
+https://codeforces.com/blog/entry/45223
+
+https://codeforces.com/blog/entry/20935
+
+**Dp problems**
+
+https://codeforces.com/blog/entry/67679
+
+https://codeforces.com/blog/entry/53960. -> digit dp

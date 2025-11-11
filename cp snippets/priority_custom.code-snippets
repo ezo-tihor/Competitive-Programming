@@ -1,0 +1,17 @@
+{
+	"custom priority queue": {
+		"prefix": "priority_custom",
+		"body": [
+		  "struct myComp {",
+		  "    constexpr bool operator()( pp const& a, pp const& b)",
+		  "        const noexcept",
+		  "    {",
+		  "        return a.se < b.se;",
+		  "    }",
+		  "};",
+		  "priority_queue<pp,vector<pp>,myComp> pq;",
+		  ""
+		],
+		"description": "custom priority queue"
+	  }
+}
